@@ -2,6 +2,12 @@
 
 [English](README.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
 
+> ## 停服公告 — kg-xyz 分析后端
+>
+> **KryptoGO XYZ 分析后端（`wallet-data.kryptogo.app`）将于 2026-05-04 停止服务。**
+>
+> 该日期后，所有依赖集群分析、钱包标签、信号仪表板与 DCA/限价单重建的工具将停止运作。交易执行（`swap_tokens`）通过 OKX DEX 聚合器与本地签名完成，与 kg-xyz 后端无关，将持续可用。详细工具状态请见英文版 README 中的工具列表。
+
 **迷因币的上帝之眼** — 全网首家全维度链上辅助交易工具。
 
 聪明钱追踪 · 庄家分析 · 巨鲸监控 · 信号预警
